@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <rect width="1200" height="800" fill="#0a0a0a"/>
+  <rect x="120" y="160" width="960" height="480" rx="20" fill="#101010" stroke="#00ffd1" stroke-opacity="0.5"/>
+  <path d="M200,560 C320,460 440,520 560,420 C680,320 800,420 920,340" fill="none" stroke="#00e5ff" stroke-width="6"/>
+  <text x="200" y="620" fill="#e5fbf6" font-family="monospace" font-size="28">42% infra cost reduction</text>
+</svg>
+

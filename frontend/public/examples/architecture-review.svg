@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <rect width="1200" height="800" fill="#0a0a0a"/>
+  <g stroke="#00ffd1" stroke-opacity="0.6">
+    <rect x="160" y="180" width="240" height="120" rx="12" fill="#101010"/>
+    <rect x="480" y="180" width="240" height="120" rx="12" fill="#101010"/>
+    <rect x="800" y="180" width="240" height="120" rx="12" fill="#101010"/>
+    <rect x="320" y="360" width="240" height="120" rx="12" fill="#101010"/>
+    <rect x="640" y="360" width="240" height="120" rx="12" fill="#101010"/>
+    <line x1="280" y1="300" x2="360" y2="360" />
+    <line x1="600" y1="300" x2="560" y2="360" />
+    <line x1="920" y1="300" x2="760" y2="360" />
+  </g>
+  <text x="200" y="540" fill="#e5fbf6" font-family="monospace" font-size="28">Modular services • Clear SLOs</text>
+</svg>
+

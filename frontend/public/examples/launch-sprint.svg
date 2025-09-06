@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <rect width="1200" height="800" fill="#0a0a0a"/>
+  <rect x="160" y="160" width="880" height="480" rx="20" fill="#0f0f0f" stroke="#00ffd1" stroke-opacity="0.6"/>
+  <path d="M220,560 C320,500 420,520 520,460 C620,400 720,440 820,380 C920,320 980,340 1040,320" fill="none" stroke="#00ffd1" stroke-width="6"/>
+  <text x="220" y="620" fill="#e5fbf6" font-family="monospace" font-size="28">5.2x follower growth</text>
+</svg>
+

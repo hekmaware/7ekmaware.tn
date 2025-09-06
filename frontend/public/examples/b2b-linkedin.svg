@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <rect width="1200" height="800" fill="#0a0a0a"/>
+  <rect x="140" y="160" width="920" height="480" rx="24" fill="#0f0f0f" stroke="#00e5ff" stroke-opacity="0.6"/>
+  <rect x="200" y="220" width="160" height="160" rx="16" fill="#101010" stroke="#00ffd1"/>
+  <rect x="380" y="220" width="560" height="40" rx="8" fill="#111" stroke="#2dd4bf"/>
+  <rect x="380" y="280" width="520" height="40" rx="8" fill="#111" stroke="#2dd4bf"/>
+  <text x="200" y="560" fill="#e5fbf6" font-family="monospace" font-size="28">Persona-led content • UTM CTAs</text>
+</svg>
+
