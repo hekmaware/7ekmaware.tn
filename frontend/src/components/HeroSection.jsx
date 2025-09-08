@@ -14,7 +14,7 @@ const HeroSection = () => {
       {/* 3D Animated Logo */}
       <div className="absolute top-20 left-0 right-0 h-24 z-5 flex items-center justify-center">
         <Animated3DLogo />
-      </div>
+        </div>
       
       <div className="max-w-6xl mx-auto px-6 text-center relative z-10 w-full py-16">
         <motion.div 
@@ -52,23 +52,23 @@ const HeroSection = () => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
-            <Link 
-              to="/services" 
+          <Link 
+            to="/services" 
               className="px-8 py-4 bg-gradient-to-r from-blue-500 to-cyan-500 text-white font-semibold rounded-lg hover:from-blue-600 hover:to-cyan-600 transition-all duration-300 leading-none shadow-lg hover:shadow-blue-500/25"
-            >
-              Explore Services
-            </Link>
+          >
+            Explore Services
+          </Link>
           </motion.div>
           <motion.div
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
-            <Link 
-              to="/contact" 
+          <Link 
+            to="/contact" 
               className="px-8 py-4 border-2 border-blue-400 text-blue-400 font-semibold rounded-lg hover:bg-blue-400 hover:text-white transition-all duration-300 leading-none backdrop-blur-sm bg-white/5"
-            >
-              Get Started
-            </Link>
+          >
+            Get Started
+          </Link>
           </motion.div>
         </motion.div>
         
@@ -95,7 +95,7 @@ const HeroSection = () => {
               </div>
               <div className="text-gray-300 text-sm md:text-base">
                 {stat.label}
-              </div>
+        </div>
             </motion.div>
           ))}
         </motion.div>
